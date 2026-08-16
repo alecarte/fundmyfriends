@@ -1,0 +1,16 @@
+# Supabase project config. Link to the real project (HUMAN queue) with:
+#   supabase link --project-ref <ref>
+project_id = "fundmyfriends"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+# Auth is handled by BetterAuth, not Supabase Auth.
+enabled = false

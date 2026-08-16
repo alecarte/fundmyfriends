@@ -1,0 +1,17 @@
+{
+  "name": "fundmyfriends",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "guardrails": "turbo run test --filter=@fundmyfriends/guardrails"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0"
+  }
+}
